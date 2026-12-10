@@ -22,6 +22,8 @@ When a date is loaded from retention storage, the page displays **Archived video
 
 Individual playback and downloads can resolve active or retention files. Archived deletion and bulk actions are not fully supported: those routes still target active storage. Avoid using those controls for retention copies until that limitation is fixed.
 
+Deleting the last clips in a day, individually or with **Delete selected**, returns to the home page when the empty day folder is removed. If clips remain, you stay on that day's page.
+
 ## Stars
 
 Select the star beside a clip to toggle its bookmark. A selected star is yellow. Open **Starred** to see available bookmarked clips across dates, including retention copies. Unstarring removes the bookmark, not the video.

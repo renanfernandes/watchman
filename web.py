@@ -1331,6 +1331,7 @@ def delete_video(date_str: str, filename: str):
     date_dir = ARCHIVE_DIR / date_str
     if date_dir.exists() and not any(date_dir.iterdir()):
         date_dir.rmdir()
+        return redirect(url_for("index"))
 
     return redirect(url_for("by_date", date_str=date_str))
 
@@ -1414,6 +1415,8 @@ def bulk_action(date_str: str):
         date_dir = ARCHIVE_DIR / date_str
         if date_dir.exists() and not any(date_dir.iterdir()):
             date_dir.rmdir()
+        if not date_dir.exists():
+            return redirect(url_for("index"))
         return redirect(url_for("by_date", date_str=date_str))
 
     elif action == "download":

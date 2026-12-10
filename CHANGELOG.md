@@ -6,6 +6,10 @@ Changes are recorded here rather than scattered through troubleshooting instruct
 
 ## Unreleased
 
+### Fixed
+
+- Return to the home page instead of a missing date page after deleting the last clips in a day, for both single and bulk deletion.
+
 ### Documentation
 
 - Split installation, configuration, web usage, storage, and operational guidance into linked guides.
